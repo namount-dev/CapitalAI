@@ -1,0 +1,11 @@
+﻿portfolio_id;segment;product_type;exposure_ead;prob_default;loss_given_default;interest_margin;operational_cost;capital_requirement;region
+B001;Corporate;LTerm_Loan;5000000;0.015;0.40;0.025;40000;450000;EU
+B002;SME;LTerm_Loan;2000000;0.035;0.45;0.035;22000;210000;EU
+B003;Retail;Mortgage;8000000;0.005;0.20;0.015;60000;380000;EU
+B004;Retail;Consumer_Loan;1500000;0.060;0.60;0.090;30000;260000;LATAM
+B005;Corporate;Revolving_Credit;7000000;0.020;0.35;0.030;65000;600000;US
+B006;Public_Sector;LTerm_Loan;3000000;0.003;0.15;0.012;25000;150000;EU
+B007;SME;Overdraft;1200000;0.045;0.50;0.060;18000;170000;APAC
+B008;Retail;Auto_Loan;2500000;0.025;0.35;0.050;28000;200000;EU
+B009;Corporate;Project_Finance;9000000;0.018;0.45;0.040;90000;900000;MEA
+B010;SME;Leasing;1800000;0.030;0.40;0.055;20000;190000;US

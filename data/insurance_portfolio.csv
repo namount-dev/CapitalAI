@@ -1,0 +1,11 @@
+﻿portfolio_id;line_of_business;product_type;gwp;loss_ratio;expense_ratio;investment_yield;solvency_capital_requirement;geography
+I001;Life;Unit_Linked;15000000;0.65;0.18;0.025;1200000;EU
+I002;Life;Traditional;22000000;0.72;0.20;0.030;2000000;EU
+I003;NonLife;Motor;18000000;0.78;0.22;0.018;2500000;EU
+I004;NonLife;Property;12000000;0.60;0.24;0.020;1800000;US
+I005;NonLife;Health;16000000;0.85;0.19;0.021;2600000;APAC
+I006;Life;Protection;9000000;0.55;0.21;0.027;800000;LATAM
+I007;NonLife;Liability;8000000;0.70;0.23;0.019;1500000;EU
+I008;Life;Savings;14000000;0.68;0.19;0.026;1300000;MEA
+I009;NonLife;Travel;3000000;0.50;0.25;0.017;400000;EU
+I010;NonLife;Home;10000000;0.62;0.20;0.020;1600000;US

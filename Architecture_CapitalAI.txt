@@ -1,0 +1,45 @@
+CapitalAI/
+├── data/
+│   ├── bank_portfolios.csv
+│   ├── insurance_portfolios.csv
+│   ├── stress_scenarios.csv
+│   └── esg_scores.csv
+│
+├── models/
+│   ├── raroc.py
+│   ├── eva.py
+│   ├── stress_test.py
+│   └── esg.py
+│
+├── services/
+│   ├── recommendation_engine.py
+│   ├── optimization_engine.py
+│   └── data_loader.py
+│
+├── app/
+│   ├── dashboard.py
+│   └── pages/
+│       ├── executive.py
+│       ├── raroc_page.py
+│       ├── stress_page.py
+│       └── esg_page.py
+│
+├── config/
+│   ├── settings.yaml
+│
+├── reports/
+│   └── samples/
+│       ├── executive_summary.pdf   (placeholder)
+│       └── stress_test_report.pdf  (placeholder)
+│
+├── docs/
+│   ├── business_requirements.md
+│   └── model_documentation.md
+│
+├── tests/
+│   ├── test_raroc.py
+│   ├── test_stress.py
+│   └── test_recommendation.py
+│
+├── requirements.txt
+└── README.md
